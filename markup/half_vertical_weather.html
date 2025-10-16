@@ -1,0 +1,38 @@
+<div class="layout layout--col gap--space-between">
+    <div class="grid grid--cols-1">
+      <div class="item">
+        <div class="meta"></div>
+        <div class="content">
+          <img class="image" src="{{ current["icon"]}}" width=175 height=175>
+          <span class="value value--xlarge data-value-format="true"">{{current["temperature"]}}°F</span>
+          <span class="label label--underline label--large">{{current["weather_description"]}}</span>
+        </div>
+      </div>
+    </div>
+    <div class="w-full b-h-gray-5"></div>
+    <div class="grid grid--cols-2">
+      <div class="item">
+        <div class="meta"></div>
+        <div class="content">
+          <img class="image" src="{{ today["icon"]}}" width=50 height=50>
+          <span class="value value--xsmall value--tnums data-value-format="true"">{{today["min_temperature"]}}°F - {{today["max_temperature"]}}°F</span>
+          <span class="label label--underline label--small">Today</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="meta"></div>
+        <div class="content">
+          <img class="image" src="{{ tomorrow["icon"]}}" width=50 height=50>
+          <span class="value value--xsmall value--tnums data-value-format="true"">{{tomorrow["min_temperature"]}}°F - {{tomorrow["max_temperature"]}}°F</span>
+          <span class="label label--underline label--small">Tomorrow</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="title_bar">
+    <img class="image" src="https://raw.githubusercontent.com/erikflowers/weather-icons/refs/heads/master/svg/wi-thermometer.svg">
+    <span class="title">Weather - Sunnyvale, CA</span>
+    <span class="label label--small">{{current["time"]}}</span>
+  </div>
+  

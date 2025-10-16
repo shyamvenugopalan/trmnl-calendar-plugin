@@ -1,0 +1,12 @@
+services:
+  trmnl-calendar-plugin:
+    build:
+      context: .
+    ports:
+      - "9680:9680"
+    env_file: .env
+    environment:
+      WEATHER_CACHE_DIR: /app/.cache
+    volumes:
+      - ./data/cache:/app/.cache
+    restart: unless-stopped
